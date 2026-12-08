@@ -2,51 +2,42 @@
 
 - **Repo**: `https://github.com/huudang-de/K5-L2B-DAY22-DTH-OMS.git`
 - **Thành viên**: `huudang-de` (Trưởng nhóm), `hungnv0903`, `hungvu208`, `Tuan-Bach`
+- **Gói ảnh**: `class-b` (`d22_wb01.jpg`–`d22_wb20.jpg`)
+- **Cách làm CVAT**: Mỗi thành viên tự tải `class-b-student.zip`, tự tạo task trên CVAT cá nhân cho đúng phần ảnh được chia (dùng `config/cvat_oms_labels.json` / `config/cvat_pose_labels.json`), gán nhãn rồi export XML (`CVAT for images 1.1`, tắt `Save images`) để gộp vào repo.
 - **Tài liệu tham khảo**: [STUDENT_LAB.md](STUDENT_LAB.md) · [CHECKPOINTS.md](CHECKPOINTS.md) · [SUBMISSION.md](SUBMISSION.md) · [TEAM.md](TEAM.md)
 
 ---
 
 ## Làm chung cả nhóm (0–30 phút)
 
-- [ ] **Calibration (không nộp)**: Cả 4 người tự xem 4 ảnh `d22_c01`–`d22_c04`, đối chiếu [docs/GUIDELINE.md](docs/GUIDELINE.md) và [config/seat_maps/zoe_rear.json](config/seat_maps/zoe_rear.json) để thống nhất cách gán box, thuộc tính ghế, belt, pose và các ca cần review.
+- [ ] **Calibration (không nộp)**: Cả 4 người tự xem 4 ảnh `d22_c01`–`d22_c04` trong repo, đối chiếu [docs/GUIDELINE.md](docs/GUIDELINE.md) và [config/seat_maps/zoe_rear.json](config/seat_maps/zoe_rear.json) để thống nhất cách gán box, thuộc tính ghế, belt, pose và các ca cần review.
 
 ---
 
 ## 1. `huudang-de` — Nguyễn Hữu Đăng (`2A202603300`)
-> **Vai trò**: Trưởng nhóm · Setup repo & CVAT · Ảnh trống `w01`–`w05` · Pose Job 1 · Nộp bài
+> **Vai trò**: Trưởng nhóm · Setup repo · Ảnh trống `w01`–`w05` · Pose `w01, w03, w04, w05` · Nộp bài
 
-### CP1 — Setup repo, môi trường & CVAT
+### CP1 — Setup repo & môi trường
 - [x] Kiểm tra repo GitHub ở chế độ **Public** (`K5-L2B-DAY22-DTH-OMS`).
 - [x] Gửi lời mời collaborator cho `hungvu208`, `Tuan-Bach` và `hungnv0903` trên GitHub (**Settings → Collaborators** — nhắc các bạn accept).
-- [x] Tạo `.venv`, cài dependency và chạy preflight (`33 passed`, `OFFLINE_READY`):
-  ```powershell
-  python -m venv .venv
-  .\.venv\Scripts\Activate.ps1
-  python -m pip install -r requirements.txt
-  python -m pytest -q
-  python -m oms_lab preflight --config config/lab.yaml
-  ```
-- [x] Cài gói ảnh đúng ca (`class-b-student` cho ca chiều — đã cài 20 ảnh `d22_wb01`–`d22_wb20` và tạo `qc/pack_manifest.jsonl`):
-  ```powershell
-  python -m oms_lab install-pack --pack "../class-b-student"
-  ```
-- [ ] Tạo task **OMS** trên CVAT (20 ảnh bài làm, nhãn từ `config/cvat_oms_labels.json`, Segment size = 5, Overlap = 0), upload `data/prelabels/work_noisy.xml` và kiểm tra thử ảnh `w11`.
-- [ ] Tạo task **Pose** trên CVAT (8 ảnh `w01, w03, w04, w05, w08, w09, w13, w20`, nhãn từ `config/cvat_pose_labels.json`, Segment size = 4, Overlap = 0).
-- [ ] Tạo task CVAT riêng cho `Tuan-Bach` gán độc lập lần 2 để không trùng/lộ với bản gán lần 1.
-- [ ] Kiểm tra quyền sửa job và quyền export task của cả 4 thành viên.
+- [x] Tạo `.venv`, cài dependency và chạy preflight (`33 passed`, `OFFLINE_READY`).
+- [x] Cài gói ảnh ca chiều (`class-b-student` — 20 ảnh `d22_wb01`–`d22_wb20` và tạo `qc/pack_manifest.jsonl`).
 
-### CP2 — Gán lần 1 (Job 1 OMS & Job 1 Pose)
-- [ ] **OMS (Job 1, `w01`–`w05`, ảnh trống)**:
-  - [ ] `w01` (có pose)
-  - [ ] `w02` (chỉ OMS)
-  - [ ] `w03` (có pose)
-  - [ ] `w04` (có pose)
-  - [ ] `w05` (có pose)
-- [ ] **Pose (Job 1, đủ 17 điểm, `seat` khớp box `person`)**:
-  - [ ] `w01`
-  - [ ] `w03`
-  - [ ] `w04`
-  - [ ] `w05`
+### CP2 — Tự tạo CVAT cá nhân & gán lần 1
+- [ ] Tự tạo task **OMS** trên CVAT cá nhân với 5 ảnh `d22_wb01`–`d22_wb05` (dán nhãn từ `config/cvat_oms_labels.json`).
+- [ ] Tự tạo task **Pose** trên CVAT cá nhân với 4 ảnh `d22_wb01, d22_wb03, d22_wb04, d22_wb05` (dán nhãn từ `config/cvat_pose_labels.json`).
+- [ ] Gán **OMS** (`w01`–`w05`, ảnh trống):
+  - [ ] `d22_wb01.jpg` (có pose)
+  - [ ] `d22_wb02.jpg` (chỉ OMS)
+  - [ ] `d22_wb03.jpg` (có pose)
+  - [ ] `d22_wb04.jpg` (có pose)
+  - [ ] `d22_wb05.jpg` (có pose)
+- [ ] Gán **Pose** (đủ 17 điểm, `seat` khớp box `person`):
+  - [ ] `d22_wb01.jpg`
+  - [ ] `d22_wb03.jpg`
+  - [ ] `d22_wb04.jpg`
+  - [ ] `d22_wb05.jpg`
+- [ ] Export 2 file XML (`CVAT for images 1.1`, tắt `Save images`) gửi lại cho `hungvu208` gộp vào `exports/before/`.
 
 ### CP4 — Báo cáo, kiểm tra cuối & nộp bài
 - [ ] Hoàn tất [TEAM.md](TEAM.md) (điền đủ 4 thành viên, giữ trống hàng 5, giữ nguyên cột bảng).
@@ -68,21 +59,24 @@
 ---
 
 ## 2. `hungnv0903`
-> **Vai trò**: Ảnh trống `w06`–`w10` (Job 2 OMS) · Pose Job 2 · Kiểm tra đủ số lượng trước export
+> **Vai trò**: Ảnh trống `w06`–`w10` · Pose `w08, w09, w13, w20`
 
-### CP2 — Gán lần 1 (Job 2 OMS & Job 2 Pose)
-- [ ] **OMS (Job 2, `w06`–`w10`, ảnh trống)**:
-  - [ ] `w06` (chỉ OMS)
-  - [ ] `w07` (chỉ OMS)
-  - [ ] `w08` (có pose)
-  - [ ] `w09` (có pose)
-  - [ ] `w10` (chỉ OMS)
-- [ ] **Pose (Job 2, đủ 17 điểm, `seat` khớp box `person`)**:
-  - [ ] `w08`
-  - [ ] `w09`
-  - [ ] `w13`
-  - [ ] `w20`
-- [ ] Rà soát nhanh đảm bảo đủ 20 ảnh OMS và 8 ảnh Pose (mỗi skeleton đủ 17 ID) trước khi `hungvu208` export `exports/before/`.
+### CP1–CP2 — Tự tải data, tạo CVAT cá nhân & gán lần 1
+- [ ] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
+- [ ] Tự tạo task **OMS** trên CVAT cá nhân với 5 ảnh `d22_wb06`–`d22_wb10` (dán nhãn từ `config/cvat_oms_labels.json`).
+- [ ] Tự tạo task **Pose** trên CVAT cá nhân với 4 ảnh `d22_wb08, d22_wb09, d22_wb13, d22_wb20` (dán nhãn từ `config/cvat_pose_labels.json`).
+- [ ] Gán **OMS** (`w06`–`w10`, ảnh trống):
+  - [ ] `d22_wb06.jpg` (chỉ OMS)
+  - [ ] `d22_wb07.jpg` (chỉ OMS)
+  - [ ] `d22_wb08.jpg` (có pose)
+  - [ ] `d22_wb09.jpg` (có pose)
+  - [ ] `d22_wb10.jpg` (chỉ OMS)
+- [ ] Gán **Pose** (đủ 17 điểm, `seat` khớp box `person`):
+  - [ ] `d22_wb08.jpg`
+  - [ ] `d22_wb09.jpg`
+  - [ ] `d22_wb13.jpg`
+  - [ ] `d22_wb20.jpg`
+- [ ] Export 2 file XML (`CVAT for images 1.1`, tắt `Save images`) gửi lại cho `hungvu208` gộp vào `exports/before/`.
 
 ### CP4 — Báo cáo cá nhân & nộp LMS
 - [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` (khớp MSSV với `TEAM.md`).
@@ -91,31 +85,33 @@
 ---
 
 ## 3. `hungvu208`
-> **Vai trò**: Sửa prelabel nhiễu `w11`–`w20` (Jobs 3–4 OMS) · Export `before` & chạy checker `oms_lab`
+> **Vai trò**: Sửa prelabel nhiễu `w11`–`w20` · Gộp XML `before` & chạy checker `oms_lab`
 
-### CP2 — Gán lần 1 (sửa prelabel `work_noisy.xml`)
-- [ ] **OMS (Jobs 3–4, `w11`–`w20` — sửa box và thuộc tính từ `work_noisy.xml`)**:
-  - [ ] `w11` (chỉ OMS)
-  - [ ] `w12` (chỉ OMS)
-  - [ ] `w13` (OMS + Pose)
-  - [ ] `w14` (chỉ OMS)
-  - [ ] `w15` (chỉ OMS)
-  - [ ] `w16` (chỉ OMS)
-  - [ ] `w17` (chỉ OMS)
-  - [ ] `w18` (chỉ OMS)
-  - [ ] `w19` (chỉ OMS)
-  - [ ] `w20` (OMS + Pose)
+### CP1–CP2 — Tự tải data, tạo CVAT cá nhân & gán lần 1
+- [ ] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
+- [ ] Tự tạo task **OMS** trên CVAT cá nhân với 10 ảnh `d22_wb11`–`d22_wb20` (nhãn từ `config/cvat_oms_labels.json`), upload `data/prelabels/work_noisy.xml` (**Actions → Upload annotations → CVAT 1.1**).
+- [ ] Sửa box và thuộc tính từ `work_noisy.xml` trên `w11`–`w20`:
+  - [ ] `d22_wb11.jpg` (chỉ OMS)
+  - [ ] `d22_wb12.jpg` (chỉ OMS)
+  - [ ] `d22_wb13.jpg` (OMS + Pose)
+  - [ ] `d22_wb14.jpg` (chỉ OMS)
+  - [ ] `d22_wb15.jpg` (chỉ OMS)
+  - [ ] `d22_wb16.jpg` (chỉ OMS)
+  - [ ] `d22_wb17.jpg` (chỉ OMS)
+  - [ ] `d22_wb18.jpg` (chỉ OMS)
+  - [ ] `d22_wb19.jpg` (chỉ OMS)
+  - [ ] `d22_wb20.jpg` (OMS + Pose)
 
-### CP2–CP3 — Export & chạy checker `oms_lab`
-- [ ] Export bản gán lần 1 từ CVAT (**Actions → Export task dataset → CVAT for images 1.1**, tắt **Save images**) vào:
-  - [ ] `exports/before/oms.xml` (đủ 20 ảnh)
-  - [ ] `exports/before/pose.xml` (đủ 8 ảnh)
+### CP2–CP3 — Gộp XML & chạy checker `oms_lab`
+- [ ] Gộp XML lần 1 của 3 người (`huudang-de` + `hungnv0903` + `hungvu208`) thành:
+  - [ ] `exports/before/oms.xml` (đủ 20 ảnh `d22_wb01`–`d22_wb20`)
+  - [ ] `exports/before/pose.xml` (đủ 8 ảnh `w01, w03, w04, w05, w08, w09, w13, w20`)
 - [ ] Chạy checker trên bản `before`:
   ```powershell
   python -m oms_lab normalize --input exports/before --manifest work/images.jsonl --out work/before
   python -m oms_lab check --input work/before --out reports/before --config config/lab.yaml
   ```
-- [ ] Sau khi `Tuan-Bach` hoàn tất review & sửa trên CVAT, chạy checker và so sánh trên bản `after`:
+- [ ] Sau khi `Tuan-Bach` hoàn tất review & chốt bản cuối, chạy checker và so sánh trên bản `after`:
   ```powershell
   python -m oms_lab normalize --input exports/after --manifest work/images.jsonl --out work/after
   python -m oms_lab check --input work/after --out reports/after --config config/lab.yaml
@@ -132,24 +128,25 @@
 ## 4. `Tuan-Bach`
 > **Vai trò**: Gán độc lập lần 2 · Review & QC · Phiếu QC & Review Log
 
-### CP2 — Gán độc lập lần 2
-> **Lưu ý**: Không mở xem XML của bản gán lần 1 cho đến khi cả hai bên đã export xong.
-- [ ] **OMS độc lập (5 ảnh)**:
-  - [ ] `w08`
-  - [ ] `w11`
-  - [ ] `w13`
-  - [ ] `w15`
-  - [ ] `w17`
-- [ ] **Pose độc lập (3 ảnh)**:
-  - [ ] `w08`
-  - [ ] `w13`
-  - [ ] `w20`
-- [ ] Export bản gán độc lập ra XML riêng để đối chiếu với bản `before`.
+### CP1–CP2 — Tự tải data, tạo CVAT cá nhân & gán độc lập lần 2
+> **Lưu ý**: Gán trực tiếp từ ảnh trên CVAT cá nhân, **không mở xem XML lần 1** cho đến khi cả hai bên đã export xong.
+- [ ] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
+- [ ] Tự tạo task **OMS độc lập** trên CVAT cá nhân cho 5 ảnh (`config/cvat_oms_labels.json`):
+  - [ ] `d22_wb08.jpg`
+  - [ ] `d22_wb11.jpg`
+  - [ ] `d22_wb13.jpg`
+  - [ ] `d22_wb15.jpg`
+  - [ ] `d22_wb17.jpg`
+- [ ] Tự tạo task **Pose độc lập** trên CVAT cá nhân cho 3 ảnh (`config/cvat_pose_labels.json`):
+  - [ ] `d22_wb08.jpg`
+  - [ ] `d22_wb13.jpg`
+  - [ ] `d22_wb20.jpg`
+- [ ] Export XML độc lập ra file riêng để đối chiếu với `exports/before/`.
 
 ### CP3 — Review, chốt bản cuối & làm phiếu QC
 - [ ] Đối chiếu bản gán lần 1 (`exports/before/`) và bản gán độc lập trên `w08, w11, w13, w15, w17` (OMS) và `w08, w13, w20` (Pose).
 - [ ] Kiểm tra `reports/before/issues.csv` cùng ảnh gốc; xử lý `R_CHILD_REVIEW_FLAG` (bật `can_review` cho box trẻ đã xác nhận) và các cảnh báo `REVIEW`.
-- [ ] Cập nhật bản chốt cuối vào CVAT và export ra:
+- [ ] Chốt và lưu bản cuối vào:
   - [ ] `exports/after/oms.xml`
   - [ ] `exports/after/pose.xml`
 - [ ] Điền `qc/qc_form.csv` (sao chép từ `data/templates/qc_form.csv`, trả lời đủ 8 câu QC 4 bằng `yes` / `no` / `N/A`, kèm người kiểm và bằng chứng, UTF-8).
