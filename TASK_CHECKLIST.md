@@ -58,28 +58,28 @@
 
 ---
 
-## 2. `hungnv0903`
+## 2. `hungnv0903` — Nguyễn Văn Hùng (`2A202603295`)
 > **Vai trò**: Ảnh trống `w06`–`w10` · Pose `w08, w09, w13, w20`
 
 ### CP1–CP2 — Tự tải data, tạo CVAT cá nhân & gán lần 1
-- [ ] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
-- [ ] Tự tạo task **OMS** trên CVAT cá nhân với 5 ảnh `d22_wb06`–`d22_wb10` (dán nhãn từ `config/cvat_oms_labels.json`).
-- [ ] Tự tạo task **Pose** trên CVAT cá nhân với 4 ảnh `d22_wb08, d22_wb09, d22_wb13, d22_wb20` (dán nhãn từ `config/cvat_pose_labels.json`).
-- [ ] Gán **OMS** (`w06`–`w10`, ảnh trống):
-  - [ ] `d22_wb06.jpg` (chỉ OMS)
-  - [ ] `d22_wb07.jpg` (chỉ OMS)
-  - [ ] `d22_wb08.jpg` (có pose)
-  - [ ] `d22_wb09.jpg` (có pose)
-  - [ ] `d22_wb10.jpg` (chỉ OMS)
-- [ ] Gán **Pose** (đủ 17 điểm, `seat` khớp box `person`):
-  - [ ] `d22_wb08.jpg`
-  - [ ] `d22_wb09.jpg`
-  - [ ] `d22_wb13.jpg`
-  - [ ] `d22_wb20.jpg`
-- [ ] Export 2 file XML (`CVAT for images 1.1`, tắt `Save images`) gửi lại cho `hungvu208` gộp vào `exports/before/`.
+- [x] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
+- [x] Tự tạo task **OMS** trên CVAT cá nhân với 5 ảnh `d22_wb06`–`d22_wb10` (dán nhãn từ `config/cvat_oms_labels.json`).
+- [x] Tự tạo task **Pose** trên CVAT cá nhân với 4 ảnh `d22_wb08, d22_wb09, d22_wb13, d22_wb20` (dán nhãn từ `config/cvat_pose_labels.json`).
+- [x] Gán **OMS** (`w06`–`w10`, ảnh trống):
+  - [x] `d22_wb06.jpg` (chỉ OMS)
+  - [x] `d22_wb07.jpg` (chỉ OMS)
+  - [x] `d22_wb08.jpg` (có pose)
+  - [x] `d22_wb09.jpg` (có pose)
+  - [x] `d22_wb10.jpg` (chỉ OMS)
+- [x] Gán **Pose** (đủ 17 điểm, `seat` khớp box `person`):
+  - [x] `d22_wb08.jpg`
+  - [x] `d22_wb09.jpg`
+  - [x] `d22_wb13.jpg`
+  - [x] `d22_wb20.jpg`
+- [x] Export 2 file XML (`CVAT for images 1.1`, tắt `Save images`) gửi lại cho `hungvu208` gộp vào `exports/before/`.
 
 ### CP4 — Báo cáo cá nhân & nộp LMS
-- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` (khớp MSSV với `TEAM.md`).
+- [x] Viết báo cáo cá nhân `report/team/2A202603295_NguyenVanHung.md` (khớp MSSV với `TEAM.md`).
 - [ ] Nộp URL fork công khai của nhóm lên LMS đúng hạn.
 
 ---
