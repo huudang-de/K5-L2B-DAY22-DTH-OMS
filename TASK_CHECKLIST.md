@@ -1,6 +1,6 @@
 # Day 22 OMS — Checklist công việc theo từng thành viên
 
-- **Repo**: `https://github.com/huudang-de/K5-L23-Day22-OMS.git`
+- **Repo**: `https://github.com/huudang-de/K5-L2B-DAY22-DTH-OMS.git`
 - **Thành viên**: `huudang-de` (Trưởng nhóm), `hungvu208`, `Tuan-Bach`
 - **Tài liệu tham khảo**: [STUDENT_LAB.md](STUDENT_LAB.md) · [CHECKPOINTS.md](CHECKPOINTS.md) · [SUBMISSION.md](SUBMISSION.md) · [TEAM.md](TEAM.md)
 
@@ -15,9 +15,9 @@
 ## 1. `huudang-de` (Trưởng nhóm · Setup · Ảnh trống `w01`–`w10` · Nộp bài)
 
 ### CP1 — Setup repo, môi trường & CVAT
-- [ ] Kiểm tra repo GitHub ở chế độ **Public** (và đặt đúng tên quy ước nếu cần: `K5-<Level>-DAY22-<TenNhom>-OMS`).
-- [ ] Thêm `hungvu208` và `Tuan-Bach` làm collaborator trên GitHub (**Settings → Collaborators**).
-- [ ] Tạo `.venv`, cài dependency và chạy preflight:
+- [x] Kiểm tra repo GitHub ở chế độ **Public** (`K5-L2B-DAY22-DTH-OMS`).
+- [x] Thêm `hungvu208` và `Tuan-Bach` làm collaborator trên GitHub (**Settings → Collaborators** — đã gửi lời mời, cần 2 bạn accept).
+- [x] Tạo `.venv`, cài dependency và chạy preflight (`33 passed`, `OFFLINE_READY`):
   ```powershell
   python -m venv .venv
   .\.venv\Scripts\Activate.ps1
