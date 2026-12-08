@@ -26,7 +26,7 @@
   python -m pytest -q
   python -m oms_lab preflight --config config/lab.yaml
   ```
-- [ ] Cài gói ảnh đúng ca (`class-b-student` cho ca chiều):
+- [x] Cài gói ảnh đúng ca (`class-b-student` cho ca chiều — đã cài 20 ảnh `d22_wb01`–`d22_wb20` và tạo `qc/pack_manifest.jsonl`):
   ```powershell
   python -m oms_lab install-pack --pack "../class-b-student"
   ```

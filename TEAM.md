@@ -4,7 +4,7 @@
 
 - Tên nhóm: DTH
 - Level và ca: L2B
-- Mã gói đề:
+- Mã gói đề: class-b
 - URL fork: https://github.com/huudang-de/K5-L2B-DAY22-DTH-OMS.git
 
 ## Thành viên
