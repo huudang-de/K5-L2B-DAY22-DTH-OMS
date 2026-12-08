@@ -14,7 +14,7 @@
 | 1 | Nguyễn Hữu Đăng | 2A202603300 | Trưởng nhóm, Setup repo & CVAT, OMS w01–w05, Pose w01/w03/w04/w05, Nộp bài |
 | 2 | | | |
 | 3 | | | |
-| 4 | | | |
+| 4 | Bạch Đăng Ngọc Tuấn | 2A202603314 | Gán độc lập lần 2 (OMS w08/w11/w13/w15/w17, Pose w08/w13/w20), Review & QC, Phiếu QC & Review Log |
 | 5 | | | |
 
 Giữ các cột của bảng để lệnh tự kiểm đối chiếu MSSV. Nhóm 4 người để trống hàng số 5. Mỗi thành viên nộp một [báo cáo cá nhân](report/team/MSSV_HoTen.md). Trưởng nhóm kiểm danh sách thành viên, báo cáo và tag trước khi nộp.
