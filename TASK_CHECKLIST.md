@@ -88,47 +88,47 @@
 
 ---
 
-## 3. `hungvu208`
+## 3. `hungvu208` — Vu Huu Hung (`2A202603306`)
 
 > **Vai trò**: Sửa prelabel nhiễu `w11`–`w20` · Gộp XML `before` & chạy checker `oms_lab`
 
 ### CP1–CP2 — Tự tải data, tạo CVAT cá nhân & gán lần 1
 
-- [ ] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
-- [ ] Tự tạo task **OMS** trên CVAT cá nhân với 10 ảnh `d22_wb11`–`d22_wb20` (nhãn từ `config/cvat_oms_labels.json`), upload `data/prelabels/work_noisy.xml` (**Actions → Upload annotations → CVAT 1.1**).
-- [ ] Sửa box và thuộc tính từ `work_noisy.xml` trên `w11`–`w20`:
-  - [ ] `d22_wb11.jpg` (chỉ OMS)
-  - [ ] `d22_wb12.jpg` (chỉ OMS)
-  - [ ] `d22_wb13.jpg` (OMS + Pose)
-  - [ ] `d22_wb14.jpg` (chỉ OMS)
-  - [ ] `d22_wb15.jpg` (chỉ OMS)
-  - [ ] `d22_wb16.jpg` (chỉ OMS)
-  - [ ] `d22_wb17.jpg` (chỉ OMS)
-  - [ ] `d22_wb18.jpg` (chỉ OMS)
-  - [ ] `d22_wb19.jpg` (chỉ OMS)
-  - [ ] `d22_wb20.jpg` (OMS + Pose)
+- [x] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
+- [x] Tự tạo task **OMS** trên CVAT cá nhân với 10 ảnh `d22_wb11`–`d22_wb20` (nhãn từ `config/cvat_oms_labels.json`), upload `data/prelabels/work_noisy.xml` (**Actions → Upload annotations → CVAT 1.1**).
+- [x] Sửa box và thuộc tính từ `work_noisy.xml` trên `w11`–`w20`:
+  - [x] `d22_wb11.jpg` (chỉ OMS)
+  - [x] `d22_wb12.jpg` (chỉ OMS)
+  - [x] `d22_wb13.jpg` (OMS + Pose)
+  - [x] `d22_wb14.jpg` (chỉ OMS)
+  - [x] `d22_wb15.jpg` (chỉ OMS)
+  - [x] `d22_wb16.jpg` (chỉ OMS)
+  - [x] `d22_wb17.jpg` (chỉ OMS)
+  - [x] `d22_wb18.jpg` (chỉ OMS)
+  - [x] `d22_wb19.jpg` (chỉ OMS)
+  - [x] `d22_wb20.jpg` (OMS + Pose)
 
 ### CP2–CP3 — Gộp XML & chạy checker `oms_lab`
 
-- [ ] Gộp XML lần 1 của 3 người (`huudang-de` + `hungnv0903` + `hungvu208`) thành:
-  - [ ] `exports/before/oms.xml` (đủ 20 ảnh `d22_wb01`–`d22_wb20`)
-  - [ ] `exports/before/pose.xml` (đủ 8 ảnh `w01, w03, w04, w05, w08, w09, w13, w20`)
-- [ ] Chạy checker trên bản `before`:
+- [x] Gộp XML lần 1 của 3 người (`huudang-de` + `hungnv0903` + `hungvu208`) thành:
+  - [x] `exports/before/oms.xml` (đủ 20 ảnh `d22_wb01`–`d22_wb20`)
+  - [x] `exports/before/pose.xml` (đủ 8 ảnh `w01, w03, w04, w05, w08, w09, w13, w20`)
+- [x] Chạy checker trên bản `before`:
   ```powershell
   python -m oms_lab normalize --input exports/before --manifest work/images.jsonl --out work/before
   python -m oms_lab check --input work/before --out reports/before --config config/lab.yaml
   ```
-- [ ] Sau khi `Tuan-Bach` hoàn tất review & chốt bản cuối, chạy checker và so sánh trên bản `after`:
+- [x] Sau khi `Tuan-Bach` hoàn tất review & chốt bản cuối, chạy checker và so sánh trên bản `after`:
   ```powershell
   python -m oms_lab normalize --input exports/after --manifest work/images.jsonl --out work/after
   python -m oms_lab check --input work/after --out reports/after --config config/lab.yaml
   python -m oms_lab compare --before reports/before --after reports/after --out reports/compare
   ```
-- [ ] Xác nhận `exports/after` qua schema, không còn `ERROR` chưa xử lý.
+- [x] Xác nhận `exports/after` qua schema, không còn `ERROR` chưa xử lý.
 
 ### CP4 — Báo cáo cá nhân & nộp LMS
 
-- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` (khớp MSSV với `TEAM.md`).
+- [x] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` (khớp MSSV với `TEAM.md`).
 - [ ] Nộp URL fork công khai của nhóm lên LMS đúng hạn.
 
 ---
