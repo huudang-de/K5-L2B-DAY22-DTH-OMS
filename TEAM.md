@@ -11,7 +11,7 @@
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | Nguyễn Hữu Đăng | 2A202603300 | Trưởng nhóm, Setup repo & CVAT, OMS w01–w10, Pose w01/w03/w04/w05, Nộp bài |
+| 1 | Nguyễn Hữu Đăng | 2A202603300 | Trưởng nhóm, Setup repo & CVAT, OMS w01–w05, Pose w01/w03/w04/w05, Nộp bài |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
