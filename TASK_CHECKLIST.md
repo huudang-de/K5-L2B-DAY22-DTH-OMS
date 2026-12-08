@@ -15,35 +15,39 @@
 ---
 
 ## 1. `huudang-de` — Nguyễn Hữu Đăng (`2A202603300`)
+
 > **Vai trò**: Trưởng nhóm · Setup repo · Ảnh trống `w01`–`w05` · Pose `w01, w03, w04, w05` · Nộp bài
 
 ### CP1 — Setup repo & môi trường
-- [x] Kiểm tra repo GitHub ở chế độ **Public** (`K5-L2B-DAY22-DTH-OMS`).
-- [x] Gửi lời mời collaborator cho `hungvu208`, `Tuan-Bach` và `hungnv0903` trên GitHub (**Settings → Collaborators** — nhắc các bạn accept).
-- [x] Tạo `.venv`, cài dependency và chạy preflight (`33 passed`, `OFFLINE_READY`).
-- [x] Cài gói ảnh ca chiều (`class-b-student` — 20 ảnh `d22_wb01`–`d22_wb20` và tạo `qc/pack_manifest.jsonl`).
+
+- [X] Kiểm tra repo GitHub ở chế độ **Public** (`K5-L2B-DAY22-DTH-OMS`).
+- [X] Gửi lời mời collaborator cho `hungvu208`, `Tuan-Bach` và `hungnv0903` trên GitHub (**Settings → Collaborators** — nhắc các bạn accept).
+- [X] Tạo `.venv`, cài dependency và chạy preflight (`33 passed`, `OFFLINE_READY`).
+- [X] Cài gói ảnh ca chiều (`class-b-student` — 20 ảnh `d22_wb01`–`d22_wb20` và tạo `qc/pack_manifest.jsonl`).
 
 ### CP2 — Tự tạo CVAT cá nhân & gán lần 1
-- [ ] Tự tạo task **OMS** trên CVAT cá nhân với 5 ảnh `d22_wb01`–`d22_wb05` (dán nhãn từ `config/cvat_oms_labels.json`).
-- [ ] Tự tạo task **Pose** trên CVAT cá nhân với 4 ảnh `d22_wb01, d22_wb03, d22_wb04, d22_wb05` (dán nhãn từ `config/cvat_pose_labels.json`).
-- [ ] Gán **OMS** (`w01`–`w05`, ảnh trống):
-  - [ ] `d22_wb01.jpg` (có pose)
-  - [ ] `d22_wb02.jpg` (chỉ OMS)
-  - [ ] `d22_wb03.jpg` (có pose)
-  - [ ] `d22_wb04.jpg` (có pose)
-  - [ ] `d22_wb05.jpg` (có pose)
-- [ ] Gán **Pose** (đủ 17 điểm, `seat` khớp box `person`):
-  - [ ] `d22_wb01.jpg`
-  - [ ] `d22_wb03.jpg`
-  - [ ] `d22_wb04.jpg`
-  - [ ] `d22_wb05.jpg`
-- [ ] Export 2 file XML (`CVAT for images 1.1`, tắt `Save images`) gửi lại cho `hungvu208` gộp vào `exports/before/`.
+
+- [X] Tự tạo task **OMS** trên CVAT cá nhân với 5 ảnh `d22_wb01`–`d22_wb05` (dán nhãn từ `config/cvat_oms_labels.json`).
+- [X] Tự tạo task **Pose** trên CVAT cá nhân với 4 ảnh `d22_wb01, d22_wb03, d22_wb04, d22_wb05` (dán nhãn từ `config/cvat_pose_labels.json`).
+- [X] Gán **OMS** (`w01`–`w05`, ảnh trống):
+  - [X] `d22_wb01.jpg` (có pose)
+  - [X] `d22_wb02.jpg` (chỉ OMS)
+  - [X] `d22_wb03.jpg` (có pose)
+  - [X] `d22_wb04.jpg` (có pose)
+  - [X] `d22_wb05.jpg` (có pose)
+- [X] Gán **Pose** (đủ 17 điểm, `seat` khớp box `person`):
+  - [X] `d22_wb01.jpg`
+  - [X] `d22_wb03.jpg`
+  - [X] `d22_wb04.jpg`
+  - [X] `d22_wb05.jpg`
+- [X] Export 2 file XML (`CVAT for images 1.1`, tắt `Save images`) gửi lại cho `hungvu208` gộp vào `exports/before/`.
 
 ### CP4 — Báo cáo, kiểm tra cuối & nộp bài
-- [ ] Hoàn tất [TEAM.md](TEAM.md) (điền đủ 4 thành viên, giữ trống hàng 5, giữ nguyên cột bảng).
-- [ ] Hoàn thành báo cáo nhóm [report/team/group_report.md](report/team/group_report.md) (đủ 4 mục, bằng chứng, lệnh chạy lại).
-- [ ] Hoàn thành báo cáo cá nhân [report/team/2A202603300_NguyenHuuDang.md](report/team/2A202603300_NguyenHuuDang.md).
-- [ ] Chạy làm sạch metadata và kiểm tra bài nộp:
+
+- [ ] Hoàn tất [TEAM.md](TEAM.md) (điền đủ 4 thành viên, giữ trống hàng 5, giữ nguyên cột bảng — còn chờ hàng 3 của `hungvu208`).
+- [X] Hoàn thành báo cáo nhóm [report/team/group_report.md](report/team/group_report.md) (đủ 4 mục, bằng chứng, lệnh chạy lại).
+- [X] Hoàn thành báo cáo cá nhân [report/team/2A202603300_NguyenHuuDang.md](report/team/2A202603300_NguyenHuuDang.md).
+- [ ] Chạy làm sạch metadata (`strip-metadata` đã sạch) và kiểm tra bài nộp (`verify-submission` chờ `TEAM.md` hàng 3):
   ```powershell
   python -m oms_lab strip-metadata
   python -m oms_lab verify-submission
@@ -85,9 +89,11 @@
 ---
 
 ## 3. `hungvu208`
+
 > **Vai trò**: Sửa prelabel nhiễu `w11`–`w20` · Gộp XML `before` & chạy checker `oms_lab`
 
 ### CP1–CP2 — Tự tải data, tạo CVAT cá nhân & gán lần 1
+
 - [ ] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
 - [ ] Tự tạo task **OMS** trên CVAT cá nhân với 10 ảnh `d22_wb11`–`d22_wb20` (nhãn từ `config/cvat_oms_labels.json`), upload `data/prelabels/work_noisy.xml` (**Actions → Upload annotations → CVAT 1.1**).
 - [ ] Sửa box và thuộc tính từ `work_noisy.xml` trên `w11`–`w20`:
@@ -103,6 +109,7 @@
   - [ ] `d22_wb20.jpg` (OMS + Pose)
 
 ### CP2–CP3 — Gộp XML & chạy checker `oms_lab`
+
 - [ ] Gộp XML lần 1 của 3 người (`huudang-de` + `hungnv0903` + `hungvu208`) thành:
   - [ ] `exports/before/oms.xml` (đủ 20 ảnh `d22_wb01`–`d22_wb20`)
   - [ ] `exports/before/pose.xml` (đủ 8 ảnh `w01, w03, w04, w05, w08, w09, w13, w20`)
@@ -120,16 +127,20 @@
 - [ ] Xác nhận `exports/after` qua schema, không còn `ERROR` chưa xử lý.
 
 ### CP4 — Báo cáo cá nhân & nộp LMS
+
 - [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` (khớp MSSV với `TEAM.md`).
 - [ ] Nộp URL fork công khai của nhóm lên LMS đúng hạn.
 
 ---
 
 ## 4. `Tuan-Bach`
+
 > **Vai trò**: Gán độc lập lần 2 · Review & QC · Phiếu QC & Review Log
 
 ### CP1–CP2 — Tự tải data, tạo CVAT cá nhân & gán độc lập lần 2
+
 > **Lưu ý**: Gán trực tiếp từ ảnh trên CVAT cá nhân, **không mở xem XML lần 1** cho đến khi cả hai bên đã export xong.
+
 - [ ] Tải `class-b-student.zip`, giải nén lấy bộ ảnh `d22_wb01`–`d22_wb20`.
 - [ ] Tự tạo task **OMS độc lập** trên CVAT cá nhân cho 5 ảnh (`config/cvat_oms_labels.json`):
   - [ ] `d22_wb08.jpg`
@@ -144,6 +155,7 @@
 - [ ] Export XML độc lập ra file riêng để đối chiếu với `exports/before/`.
 
 ### CP3 — Review, chốt bản cuối & làm phiếu QC
+
 - [ ] Đối chiếu bản gán lần 1 (`exports/before/`) và bản gán độc lập trên `w08, w11, w13, w15, w17` (OMS) và `w08, w13, w20` (Pose).
 - [ ] Kiểm tra `reports/before/issues.csv` cùng ảnh gốc; xử lý `R_CHILD_REVIEW_FLAG` (bật `can_review` cho box trẻ đã xác nhận) và các cảnh báo `REVIEW`.
 - [ ] Chốt và lưu bản cuối vào:
@@ -154,5 +166,6 @@
 - [ ] Chốt quyết định **Release / Hold / Rework** kèm bằng chứng cho báo cáo nhóm.
 
 ### CP4 — Báo cáo cá nhân & nộp LMS
+
 - [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` (khớp MSSV với `TEAM.md`).
 - [ ] Nộp URL fork công khai của nhóm lên LMS đúng hạn.
